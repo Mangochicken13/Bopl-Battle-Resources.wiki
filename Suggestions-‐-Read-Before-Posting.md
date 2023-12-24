@@ -2,11 +2,25 @@
 
 This post aims to reduce clutter and repeat suggestions, by linking to megathreads where appropriate, and having some important information you should read before making a suggestion.
 
+This is a mirror of what will be a discord thread, as such the links won't naturally embed, and i have no inclination to do that myself here, as this is mostly for seeing the formatting outsite of discord.
+
 ---
 
 # Links
 
-[placeholder]
+[General](#General)  
+
+[Frequently Suggested Things](#Frequently-Suggested-Things)
+
+[Already Answered Suggestions](#Already-Answered-Suggestions)
+
+[Duplicate Suggestions](#Duplicate-Suggestions)
+
+[How To Make a Good Suggestion](#How-To-Make-a-Good-Suggestion)
+
+[Megathreads](#Megathreads)
+
+[Popular Suggestions](#Popular-Suggestions)
 
 ---
 
@@ -129,7 +143,7 @@ Links to popular suggestions will follow below, but since they are kept here ple
 
 Just to clarify, these are not endorsed by me, or any of the other moderators unless otherwise specified
 
-If you have a thread you think should be here, feel free to mention it in this thread - 
+If you have a thread you think should be here, feel free to mention it in this thread - (link to a non-existant discord thread at the time of editing)
 
 - Emojis - https://discord.com/channels/1091369043488936028/1183749382357663774
 - Ice Projectile - https://discord.com/channels/1091369043488936028/1147786080989495376
@@ -137,3 +151,5 @@ If you have a thread you think should be here, feel free to mention it in this t
 - Slowzone - https://discord.com/channels/1091369043488936028/1183634279733923930
 - Spiderweb - https://discord.com/channels/1091369043488936028/1176964114619314176
 - Sunset(?) biome - https://discord.com/channels/1091369043488936028/1175754214404796447
+
+[Back to the top](#Read-Before-Posting)
