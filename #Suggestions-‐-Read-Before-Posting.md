@@ -1,0 +1,139 @@
+# Read Before Posting!
+
+This post aims to reduce clutter and repeat suggestions, by linking to megathreads where appropriate, and having some important information you should read before making a suggestion.
+
+---
+
+# Links
+
+[placeholder]
+
+---
+
+# General
+
+[placeholder]
+
+---
+
+# Frequently Suggested Things
+
+Check through this list before posting something, if your idea is here, that means you don't have to go to the trouble of making your own suggestion! Instead, you can add something to an existing one, or if you don't have something to add, just leave a positive reaction on it 
+
+Some of the bigger ones here are also answered in the FAQ https://discord.com/channels/1091369043488936028/1139618952193003610, make sure to read that before posting as well
+
+## General Suggestions
+
+- Matchmaking  
+    - Everyone knows, the 100th suggestion makes no more of an impact than the 10th did.
+- Map editor/creator
+- Configs for matches, think:
+    - Cooldown length modifier
+    - Toggle for falling abilities
+    - Toggle/slider for platforms falling
+    - Map selection
+- More demo abilities
+- Add crossplay (demo <--> full)
+- Make the game free
+- Ports to other platforms
+- Choosing which abilites are selected by the random ability
+- Anything modding related
+- More Ability slots
+- Gun Game (ability cycling)
+
+## Ability Suggestions
+
+- Invulnerability/Immunity
+- Parry
+- Shield
+- Self Destruct
+- Portals
+- Swap Ray
+- Trampoline
+- Flight
+- Airstrike (under various names)
+- Standalone ability for Cloning
+- Tether (two platforms together)
+- Some form of stun (rays, projectiles, grounded traps)
+- Drill breaking rock
+- Drill creating walkable holes
+
+## Extra Notes
+
+Anything with a random component is generally not a good idea.  
+
+Rays should affect everything, or as close to everything as is reasonable.  
+
+Transformations don't need to be complex, the existing ones of Drill, Rock, and Macho are all relatively intuitive, and don't require more than one button and the movement controls  
+
+---
+
+# Already Answered Suggestions
+
+Suggestions that Zapray has responded to, either with a negative or affirmative response will go here. A date of the response will also accompany each answer, as they might change with time.  
+The answers will be in descending order of reply date, the most recent first, the oldest at the bottom. Dates are in `YYYY/MM/DD`, to avoid complaints about `MM/DD/YYYY` or `DD/MM/YYYY` :smile:
+
+NTS, put a few placeholders above to give yourself space to edit in the future
+
+- 4-pack of game licenses - https://discord.com/channels/1091369043488936028/1174636994761085018/1174672823957082152, `2023/11/16`
+- Choose any colour - https://discord.com/channels/1091369043488936028/1144720372227379311/1160306867105435708, `2023/10/08`
+- More Abilities in the demo - https://discord.com/channels/1091369043488936028/1144274067814350858/1144315244345295000, `2023/08/25`
+- Making the platforms use Vector graphics - https://discord.com/channels/1091369043488936028/1143955567568769034, `2023/08/24`
+- Drill creating walkable holes - https://discord.com/channels/1091369043488936028/1141393645505888287/1141505973467500736, `2023/08/17`
+- Za Warudo sound effect for Time Stop - https://discord.com/channels/1091369043488936028/1139829308777574473/1139834695853547593, `2023/08/12`
+
+---
+
+# Duplicate Suggestions
+
+Please, Please, Please search through the existing suggestions before making your own. While it may be beneficial in some way 
+- We will lock/delete posts that are explicit copies, whether intentional or not
+
+---
+
+# How To Make a Good Suggestion
+
+Don't combine multiple things. Saying "I want matchmaking, and also this ability, and also this mechanic, and also can you make the game free" is a terrible way to suggest things, which muddies the conversations being had in the thread.  
+
+No per-player screen effects. Remember that local play means all the players are using the same screen, so you can't have a visual effect apply to only one player's screen
+
+Remember that controllers exist, and your ability needs to be able to function without a specific mouse input (think along the lines of a teleport to the mouse cursor)
+
+## Accessibility considerations
+
+Just because you might not have a disability doesn't mean you should ignore them in your suggestion
+
+Big things include:
+- Flashing lights
+- Loud/intense sound effects
+- Changing other player's controls
+- Anything requiring extensive mashing, and ideally no holding down of buttons for a long time either 
+- Common phobias (trypophobia, specific animals like spiders/snakes)
+- Complicated control schemes should be avoided where possible. The most complex abilities in the base game are probably Grapple, and Macho/Throw
+
+If you do have a particular disability or concern that isn't covered here, and especially so if it is a problem in the base game, please do mention it in [link to accessibilty megathread]
+
+---
+
+# Megathreads
+
+- Accessiblity megathread
+- Cosmetics - https://discord.com/channels/1091369043488936028/1144720372227379311
+- 
+
+---
+
+# Popular Suggestions
+
+Links to popular suggestions will follow below, but since they are kept here please only add a positive reaction if you don't have anything to add to the topic.  
+
+Just to clarify, these are not endorsed by me, or any of the other moderators unless otherwise specified
+
+If you have a thread you think should be here, feel free to mention it in this thread - 
+
+- Emojis - https://discord.com/channels/1091369043488936028/1183749382357663774
+- Ice Projectile - https://discord.com/channels/1091369043488936028/1147786080989495376
+- Anchor - https://discord.com/channels/1091369043488936028/1186788703180439732
+- Slowzone - https://discord.com/channels/1091369043488936028/1183634279733923930
+- Spiderweb - https://discord.com/channels/1091369043488936028/1176964114619314176
+- Sunset(?) biome - https://discord.com/channels/1091369043488936028/1175754214404796447
