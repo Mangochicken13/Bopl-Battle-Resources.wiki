@@ -90,7 +90,7 @@ Transformations don't need to be complex, the existing ones of Drill, Rock, and 
 Suggestions that Zapray has responded to, either with a negative or affirmative response will go here. A date of the response will also accompany each answer, as they might change with time.  
 The answers will be in descending order of reply date, the most recent first, the oldest at the bottom. Dates are in `YYYY/MM/DD`, to avoid complaints about `MM/DD/YYYY` or `DD/MM/YYYY` :smile:
 
-These are hidden discord links, clicking them should bring you to the relative message or channel, depending on what was more appropriate to link
+These are hidden discord links, clicking them should bring you to the relevant message or channel, depending on what was more appropriate to link
 
 - [4-pack of game licenses](https://discord.com/channels/1091369043488936028/1174636994761085018/1174672823957082152), `2023/11/16`
 - [Choose any colour](https://discord.com/channels/1091369043488936028/1144720372227379311/1160306867105435708), `2023/10/08`
