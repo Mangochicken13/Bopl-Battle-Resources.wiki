@@ -2,7 +2,7 @@
 
 This post aims to reduce clutter and repeat suggestions, by linking to megathreads where appropriate, and having some important information you should read before making a suggestion.
 
-This is a mirror of what will be a discord thread, as such the links won't naturally embed, and i have no inclination to do that myself here, as this is mostly for seeing the formatting outsite of discord.
+This is a mirror of what will be a discord thread, as such the links won't naturally embed like they do in discord.
 
 ---
 
@@ -34,12 +34,14 @@ This is a mirror of what will be a discord thread, as such the links won't natur
 
 Check through this list before posting something, if your idea is here, that means you don't have to go to the trouble of making your own suggestion! Instead, you can add something to an existing one, or if you don't have something to add, just leave a positive reaction on it 
 
-Some of the bigger ones here are also answered in the FAQ https://discord.com/channels/1091369043488936028/1139618952193003610, make sure to read that before posting as well
+Some of the bigger ones here are also answered in the [FAQ (Frequently Asked Questions)](https://discord.com/channels/1091369043488936028/1139618952193003610), make sure to read that before posting as well
 
 ## General Suggestions
 
-- Matchmaking  
+- **Matchmaking**
     - Everyone knows, the 100th suggestion makes no more of an impact than the 10th did.
+- Bots to play against
+- In-Game chat
 - Map editor/creator
 - Configs for matches, think:
     - Cooldown length modifier
@@ -60,6 +62,7 @@ Some of the bigger ones here are also answered in the FAQ https://discord.com/ch
 - Invulnerability/Immunity
 - Parry
 - Shield
+- Mirror
 - Self Destruct
 - Portals
 - Swap Ray
@@ -87,14 +90,14 @@ Transformations don't need to be complex, the existing ones of Drill, Rock, and 
 Suggestions that Zapray has responded to, either with a negative or affirmative response will go here. A date of the response will also accompany each answer, as they might change with time.  
 The answers will be in descending order of reply date, the most recent first, the oldest at the bottom. Dates are in `YYYY/MM/DD`, to avoid complaints about `MM/DD/YYYY` or `DD/MM/YYYY` :smile:
 
-NTS, put a few placeholders above to give yourself space to edit in the future
+These are hidden discord links, clicking them should bring you to the relative message or channel, depending on what was more appropriate to link
 
-- 4-pack of game licenses - https://discord.com/channels/1091369043488936028/1174636994761085018/1174672823957082152, `2023/11/16`
-- Choose any colour - https://discord.com/channels/1091369043488936028/1144720372227379311/1160306867105435708, `2023/10/08`
-- More Abilities in the demo - https://discord.com/channels/1091369043488936028/1144274067814350858/1144315244345295000, `2023/08/25`
-- Making the platforms use Vector graphics - https://discord.com/channels/1091369043488936028/1143955567568769034, `2023/08/24`
-- Drill creating walkable holes - https://discord.com/channels/1091369043488936028/1141393645505888287/1141505973467500736, `2023/08/17`
-- Za Warudo sound effect for Time Stop - https://discord.com/channels/1091369043488936028/1139829308777574473/1139834695853547593, `2023/08/12`
+- [4-pack of game licenses](https://discord.com/channels/1091369043488936028/1174636994761085018/1174672823957082152), `2023/11/16`
+- [Choose any colour](https://discord.com/channels/1091369043488936028/1144720372227379311/1160306867105435708), `2023/10/08`
+- [More Abilities in the demo](https://discord.com/channels/1091369043488936028/1144274067814350858/1144315244345295000), `2023/08/25`
+- [Making the platforms use Vector graphics](https://discord.com/channels/1091369043488936028/1143955567568769034), `2023/08/24`
+- [Drill creating walkable holes](https://discord.com/channels/1091369043488936028/1141393645505888287/1141505973467500736), `2023/08/17`
+- [Za Warudo sound effect for Time Stop](https://discord.com/channels/1091369043488936028/1139829308777574473/1139834695853547593), `2023/08/12`
 
 ---
 
@@ -107,11 +110,12 @@ Please, Please, Please search through the existing suggestions before making you
 
 # How To Make a Good Suggestion
 
-Don't combine multiple things. Saying "I want matchmaking, and also this ability, and also this mechanic, and also can you make the game free" is a terrible way to suggest things, which muddies the conversations being had in the thread.  
+\- Don't combine multiple things. Saying "I want matchmaking, and also this ability, and also this mechanic, and also can you make the game free" is a terrible way to suggest things, which muddies the conversations being had in the thread.  
 
-No per-player screen effects. Remember that local play means all the players are using the same screen, so you can't have a visual effect apply to only one player's screen
+\- No per-player screen effects. Remember that local play means all the players are using the same screen, so you can't have a visual effect apply to only one player's screen.  
+&nbsp;&nbsp;\- Side note, The `2.1.0` update has now set the precedent that visual effects can be different in local and online matches, but I'd still shy away from them
 
-Remember that controllers exist, and your ability needs to be able to function without a specific mouse input (think along the lines of a teleport to the mouse cursor)
+\- Remember that controllers exist, and your ability needs to be able to function without a specific mouse input (think along the lines of a teleport to the mouse cursor)
 
 ## Accessibility considerations
 
@@ -131,9 +135,9 @@ If you do have a particular disability or concern that isn't covered here, and e
 
 # Megathreads
 
-- Accessiblity megathread
-- Cosmetics - https://discord.com/channels/1091369043488936028/1144720372227379311
-- 
+- [Accessiblity](https://discord.com/channels/1091369043488936028/1189084963270819850)
+- [Cosmetics](https://discord.com/channels/1091369043488936028/1144720372227379311)
+-
 
 ---
 
@@ -143,13 +147,18 @@ Links to popular suggestions will follow below, but since they are kept here ple
 
 Just to clarify, these are not endorsed by me, or any of the other moderators unless otherwise specified
 
-If you have a thread you think should be here, feel free to mention it in this thread - (link to a non-existant discord thread at the time of editing)
+If you have a thread you think should be here, feel free to mention it in [this thread](https://discord.com/channels/1091369043488936028/1189085801875771473)
 
-- Emojis - https://discord.com/channels/1091369043488936028/1183749382357663774
-- Ice Projectile - https://discord.com/channels/1091369043488936028/1147786080989495376
-- Anchor - https://discord.com/channels/1091369043488936028/1186788703180439732
-- Slowzone - https://discord.com/channels/1091369043488936028/1183634279733923930
-- Spiderweb - https://discord.com/channels/1091369043488936028/1176964114619314176
-- Sunset(?) biome - https://discord.com/channels/1091369043488936028/1175754214404796447
+- [Emojis](https://discord.com/channels/1091369043488936028/1183749382357663774)
+- [Ice Projectile](https://discord.com/channels/1091369043488936028/1147786080989495376)
+- [Anchor](https://discord.com/channels/1091369043488936028/1186788703180439732)
+- [Slowzone](https://discord.com/channels/1091369043488936028/1183634279733923930)
+- [Spiderweb](https://discord.com/channels/1091369043488936028/1176964114619314176)
+- [Sunset(?) biome](https://discord.com/channels/1091369043488936028/1175754214404796447)
+- [Magnets](https://discord.com/channels/1091369043488936028/1184184364356075591)
+- [Lightning (Similar to an airstrike)](https://discord.com/channels/1091369043488936028/1183510849885839431)
+- [Weight(s)](https://discord.com/channels/1091369043488936028/1181432791506894978/1181432791506894978)
+- [Splice](https://discord.com/channels/1091369043488936028/1182343390319349881)
+- [Cut/Split platforms](https://discord.com/channels/1091369043488936028/1179102234156486748)
 
 [Back to the top](#Read-Before-Posting)
