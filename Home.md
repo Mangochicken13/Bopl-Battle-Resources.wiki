@@ -21,3 +21,9 @@
 [Suggestions - Read Before Posting](Suggestions-‐-Read-Before-Posting)
 
 [placeholder]
+
+***
+
+## Modding Resources
+
+[Making Mods](Making-Mods)
