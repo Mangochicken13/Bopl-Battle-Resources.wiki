@@ -137,7 +137,7 @@ If you do have a particular disability or concern that isn't covered here, and e
 
 - [Accessiblity](https://discord.com/channels/1091369043488936028/1189084963270819850)
 - [Cosmetics](https://discord.com/channels/1091369043488936028/1144720372227379311)
--
+- [Emojis](https://discord.com/channels/1091369043488936028/1183749382357663774)
 
 ---
 
@@ -160,5 +160,8 @@ If you have a thread you think should be here, feel free to mention it in [this 
 - [Weight(s)](https://discord.com/channels/1091369043488936028/1181432791506894978/1181432791506894978)
 - [Splice](https://discord.com/channels/1091369043488936028/1182343390319349881)
 - [Cut/Split platforms](https://discord.com/channels/1091369043488936028/1179102234156486748)
+- [Death art for Tesla](https://discord.com/channels/1091369043488936028/1192507570766762054)
+- [Sunset(?) biome](https://discord.com/channels/1091369043488936028/1175754214404796447)
+- [Inferno biome](https://discord.com/channels/1091369043488936028/1192932280142930060)
 
 [Back to the top](#Read-Before-Posting)
