@@ -25,11 +25,17 @@ On my computer this will output this
 
 A list of some editors that are known to be usable for BepInEx plugin development
 
-- [Visual Studio Community](https://visualstudio.microsoft.com/) -- free, code completions, project management, debugging support
+- [Visual Studio Community](https://visualstudio.microsoft.com/) -- free, code completion, project management, debugging support
 - [JetBrains Rider](https://www.jetbrains.com/rider/) -- paid, great code completion, code style suggestions, C# decompiler, crossplatform (Windows, macOS, Linux)
 - [Visual Studio Code](https://code.visualstudio.com/) -- free and lightweight, crossplatform (Windows, macOS, Linux), supports .NET and C# via plugins
 
 Technically you can use whatever you want, even something like notepad++ or even just base notepad, but using a proper IDE is heavily reccomended to streamline the development process
+
+### Visual Studio
+
+To make mods with C# and .NET you will require the `.NET desktop development` package, which you can choose when installing Visual Studio
+
+You probably need things for the other IDE's mentioned too, but I don't know what lol.
 
 ## Installing BepInEx
 
