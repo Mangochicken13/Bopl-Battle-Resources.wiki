@@ -18,7 +18,7 @@
 
 ## Community Resources
 
-[Suggestions - Read Before Posting](SuggestionsChannel/Read-Before-Posting)
+[Suggestions - Read Before Posting](/SuggestionsChannel/Read-Before-Posting)
 
 [placeholder]
 
