@@ -25,11 +25,10 @@ Also please do search for existing suggestions related to your idea, you may fin
 [Megathreads](#Megathreads)
 
 [Popular Suggestions](#Popular-Suggestions)
-
- - [Abilities](/SuggestionsChannel/PopularSuggestions/Ability.md)
- - [Ability Tweaks](/SuggestionsChannel/PopularSuggestions/AbilityTweaks.md)
- - [Achievements](/SuggestionsChannel/PopularSuggestions/Achievement.md)
- - [Discord](/SuggestionsChannel/PopularSuggestions/Discord.md)
+- [Abilities](/SuggestionsChannel/PopularSuggestions/Ability.md)
+- [Ability Tweaks](/SuggestionsChannel/PopularSuggestions/AbilityTweaks.md)
+- [Achievements](/SuggestionsChannel/PopularSuggestions/Achievement.md)
+- [Discord](/SuggestionsChannel/PopularSuggestions/Discord.md)
 
 ---
 
