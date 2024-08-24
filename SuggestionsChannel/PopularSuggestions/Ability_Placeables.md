@@ -1,4 +1,4 @@
-Back to [Abilities](/SuggestionsChannel/PopularSuggestions/Ability.md)
+Back to [Abilities](Ability)
 
 
 - [Weight(s)](<https://discord.com/channels/1091369043488936028/1181432791506894978>)
