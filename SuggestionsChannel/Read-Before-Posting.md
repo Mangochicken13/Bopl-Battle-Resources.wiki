@@ -25,10 +25,10 @@ Also please do search for existing suggestions related to your idea, you may fin
 [Megathreads](#Megathreads)
 
 [Popular Suggestions](#Popular-Suggestions)
-- [Abilities](/SuggestionsChannel/PopularSuggestions/Ability.md)
-- [Ability Tweaks](/SuggestionsChannel/PopularSuggestions/AbilityTweaks.md)
-- [Achievements](/SuggestionsChannel/PopularSuggestions/Achievement.md)
-- [Discord](/SuggestionsChannel/PopularSuggestions/Discord.md)
+- [Abilities](Ability)
+- [Ability Tweaks](AbilityTweaks)
+- [Achievements](Achievement)
+- [Discord](Discord)
 
 ---
 
@@ -181,10 +181,11 @@ Just to clarify, these are not endorsed by me, or any of the other moderators un
 
 If you have a thread you think should be here, feel free to mention it in [Popular Suggestion Applications](https://discord.com/channels/1091369043488936028/1189085801875771473)
 
-- [Abilities](/SuggestionsChannel/PopularSuggestions/Ability_All.md)
-- [Ability Tweaks](/SuggestionsChannel/PopularSuggestions/AbilityTweaks.md)
-- [Achievements](/SuggestionsChannel/PopularSuggestions/Achievement.md)
-- [Discord](/SuggestionsChannel/PopularSuggestions/Discord.md)
+- [Abilities](Ability)
+- [Ability Tweaks](AbilityTweaks)
+- [Achievements](Achievement)
+- [Discord](Discord)
+- [Other]()
 
 
 

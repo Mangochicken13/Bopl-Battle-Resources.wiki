@@ -1,14 +1,14 @@
-Back to [Read Before Posting](../Read-Before-Posting.md)
+Back to [Read Before Posting](../Read-Before-Posting)
 
 ## These suggestions concern new abilities
 (The catgories are in alphabetical order, posts are not though, might be vaguely chronological)
 
 ## Types
 
-- [[Test|Ability_Melee]]
-- [[Test2|Ability_Movement]]
-- [Placeables](/SuggestionsChannel/PopularSuggestions/Ability_Placeables.md)
-- [Projectiles](/SuggestionsChannel/PopularSuggestions/Ability_Projectiles.md)
+- [Melee](Ability_Melee)
+- [Movement](Ability_Movement)
+- [Placeables](Ability_Placeables)
+- [Projectiles](Ability_Projectiles)
 
 ---
 ---

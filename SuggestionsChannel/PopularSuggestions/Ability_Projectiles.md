@@ -1,1 +1,0 @@
-Back to [Abilities](/SuggestionsChannel/PopularSuggestions/Ability_All.md)

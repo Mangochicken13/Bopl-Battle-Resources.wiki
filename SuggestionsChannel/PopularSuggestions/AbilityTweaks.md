@@ -1,4 +1,4 @@
-Back to [Read Before Posting](../Read-Before-Posting.md)
+Back to [Read Before Posting](Read-Before-Posting)
 
 ## These suggestions concern tweaks or changes to existing achievements
 
