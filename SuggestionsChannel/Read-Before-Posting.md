@@ -1,8 +1,12 @@
 # Read Before Posting!
 
-This post aims to reduce clutter and repeat suggestions, by linking to megathreads where appropriate, and having some important information you should read before making a suggestion.
-
 This is a mirror of what will be a discord thread, as such the links won't naturally embed like they do in discord.
+
+## Before you suggest something
+
+Please remember, the game is meant to be fun. Losing control of your player unexpectedly, being suddenly slowed down, or unable to use your abilities, **typically** isn’t fun (there’s a reason blink got nerfed to only last around 0.5s on players, and grapple requires being on top of the other player to tether them), please think about what you’re suggesting before sending it
+
+Also please do search for existing suggestions related to your idea, you may find something similar that has already been posted that you can add on to or react to instead of making a duplicate post
 
 ---
 
@@ -22,6 +26,11 @@ This is a mirror of what will be a discord thread, as such the links won't natur
 
 [Popular Suggestions](#Popular-Suggestions)
 
+ - [Abilities](/SuggestionsChannel/PopularSuggestions/Ability.md)
+ - [Ability Tweaks](/SuggestionsChannel/PopularSuggestions/AbilityTweaks.md)
+ - [Achievements](/SuggestionsChannel/PopularSuggestions/Achievement.md)
+ - [Discord](/SuggestionsChannel/PopularSuggestions/Discord.md)
+
 ---
 
 # General
@@ -38,42 +47,66 @@ Some of the bigger ones here are also answered in the [FAQ (Frequently Asked Que
 
 ## General Suggestions
 
-- **Matchmaking**
-    - Everyone knows, the 100th suggestion makes no more of an impact than the 10th did.
 - Bots to play against
-- In-Game chat
-- Map editor/creator
-- Configs for matches, think:
-    - Cooldown length modifier
-    - Toggle for falling abilities
-    - Toggle/slider for platforms falling
-    - Map selection
-- More demo abilities
-- Add crossplay (demo <--> full)
-- Make the game free
-- Ports to other platforms
-- Choosing which abilites are selected by the random ability
-- Anything modding related
-- More Ability slots
 - Gun Game (ability cycling)
+
+- In-Game chat
+- Emotes/Chat
+
+- More demo abilities
+- Add crossplay for the demo and full version
+- Make the game free (the answer is no)
+
+- Map editor/creator
+- Configs for matches, think things like:
+ - Cooldown length modifier
+ - Toggle for falling abilities
+ - Toggle/slider for platforms falling
+ - Map selection
+- Keybind presets
+- Choosing which abilites are selected by the random ability
+- More Ability slots
+
+- Multiple local players in an online game
+- Ports to other platforms
+
+- Anything modding related
 
 ## Ability Suggestions
 
 - Invulnerability/Immunity
 - Parry
 - Shield
-- Mirror
+
 - Self Destruct
+
+- Mirror
 - Portals
-- Swap Ray
+- C4/Remote Explosives
 - Trampoline
-- Flight
-- Airstrike (under various names)
-- Standalone ability for Cloning
 - Tether (two platforms together)
+
+- Swap Ray
 - Some form of stun (rays, projectiles, grounded traps)
+- EMP
+
+- Airstrike (under various names)
+- Boomerang
+- Sword
+- Molotov (throwable fire)
+
+- Flight
+- Time Rewind
+
+## Tweaks to Abilities
+
+- Standalone ability for Cloning
 - Drill breaking rock
 - Drill creating walkable holes
+
+## Discord Suggestions
+
+- Memes channel
 
 ## Extra Notes
 
@@ -92,12 +125,12 @@ The answers will be in descending order of reply date, the most recent first, th
 
 These are hidden discord links, clicking them should bring you to the relevant message or channel, depending on what was more appropriate to link
 
-- [4-pack of game licenses](https://discord.com/channels/1091369043488936028/1174636994761085018/1174672823957082152), `2023/11/16`
-- [Choose any colour](https://discord.com/channels/1091369043488936028/1144720372227379311/1160306867105435708), `2023/10/08`
-- [More Abilities in the demo](https://discord.com/channels/1091369043488936028/1144274067814350858/1144315244345295000), `2023/08/25`
-- [Making the platforms use Vector graphics](https://discord.com/channels/1091369043488936028/1143955567568769034), `2023/08/24`
-- [Drill creating walkable holes](https://discord.com/channels/1091369043488936028/1141393645505888287/1141505973467500736), `2023/08/17`
-- [Za Warudo sound effect for Time Stop](https://discord.com/channels/1091369043488936028/1139829308777574473/1139834695853547593), `2023/08/12`
+- [4-pack of game licenses](<https://discord.com/channels/1091369043488936028/1174636994761085018/1174672823957082152>) `2023/11/16`
+- [Choose any colour](<https://discord.com/channels/1091369043488936028/1144720372227379311/1160306867105435708>) `2023/10/08`
+- [More Abilities in the demo](<https://discord.com/channels/1091369043488936028/1144274067814350858/1144315244345295000>) `2023/08/25` - got axed, the answer was “No” if you need to know
+- [Making the platforms use Vector graphics](<https://discord.com/channels/1091369043488936028/1143955567568769034>) `2023/08/24`
+- [Drill creating walkable holes](<https://discord.com/channels/1091369043488936028/1141393645505888287/1141505973467500736>) `2023/08/17` - got axed, you’ll just have to trust that it was answered
+- [Za Warudo sound effect for Time Stop](<https://discord.com/channels/1091369043488936028/1139829308777574473/>)1139834695853547593 `2023/08/12`
 
 ---
 
@@ -129,7 +162,7 @@ Big things include:
 - Common phobias (trypophobia, specific animals like spiders/snakes)
 - Complicated control schemes should be avoided where possible. The most complex abilities in the base game are probably Grapple, and Macho/Throw
 
-If you do have a particular disability or concern that isn't covered here, and especially so if it is a problem in the base game, please do mention it in [link to accessibilty megathread]
+If you do have a particular disability or concern that isn't covered here, and especially so if it is a problem in the base game, please do mention it in [the Accessibilty Megathread](https://discord.com/channels/1091369043488936028/1189084963270819850)
 
 ---
 
@@ -143,25 +176,26 @@ If you do have a particular disability or concern that isn't covered here, and e
 
 # Popular Suggestions
 
-Links to popular suggestions will follow below, but since they are kept here please only add a positive reaction if you don't have anything to add to the topic.  
+Links to popular suggestions will follow below in individual threads for each category, as they are visible here please only add a positive reaction if you don't have anything to add to the topic 
 
 Just to clarify, these are not endorsed by me, or any of the other moderators unless otherwise specified
 
-If you have a thread you think should be here, feel free to mention it in [this thread](https://discord.com/channels/1091369043488936028/1189085801875771473)
+If you have a thread you think should be here, feel free to mention it in [Popular Suggestion Applications](https://discord.com/channels/1091369043488936028/1189085801875771473)
 
-- [Emojis](https://discord.com/channels/1091369043488936028/1183749382357663774)
-- [Ice Projectile](https://discord.com/channels/1091369043488936028/1147786080989495376)
-- [Anchor](https://discord.com/channels/1091369043488936028/1186788703180439732)
-- [Slowzone](https://discord.com/channels/1091369043488936028/1183634279733923930)
-- [Spiderweb](https://discord.com/channels/1091369043488936028/1176964114619314176)
-- [Sunset(?) biome](https://discord.com/channels/1091369043488936028/1175754214404796447)
-- [Magnets](https://discord.com/channels/1091369043488936028/1184184364356075591)
-- [Lightning (Similar to an airstrike)](https://discord.com/channels/1091369043488936028/1183510849885839431)
-- [Weight(s)](https://discord.com/channels/1091369043488936028/1181432791506894978/1181432791506894978)
-- [Splice](https://discord.com/channels/1091369043488936028/1182343390319349881)
-- [Cut/Split platforms](https://discord.com/channels/1091369043488936028/1179102234156486748)
-- [Death art for Tesla](https://discord.com/channels/1091369043488936028/1192507570766762054)
-- [Sunset(?) biome](https://discord.com/channels/1091369043488936028/1175754214404796447)
-- [Inferno biome](https://discord.com/channels/1091369043488936028/1192932280142930060)
+- [Abilities](/SuggestionsChannel/PopularSuggestions/Ability_All.md)
+- [Ability Tweaks](/SuggestionsChannel/PopularSuggestions/AbilityTweaks.md)
+- [Achievements](/SuggestionsChannel/PopularSuggestions/Achievement.md)
+- [Discord](/SuggestionsChannel/PopularSuggestions/Discord.md)
 
-[Back to the top](#Read-Before-Posting)
+
+
+### Other
+- [Custom Mouse](<https://discord.com/channels/1091369043488936028/1198109764727615538>)
+- [Sunset(?) biome](<https://discord.com/channels/1091369043488936028/1175754214404796447>)
+- [Inferno biome](<https://discord.com/channels/1091369043488936028/1192932280142930060>)
+- [More Sudden Deaths](<https://discord.com/channels/1091369043488936028/1227805987562324059>)
+- [Rain](<https://discord.com/channels/1091369043488936028/1245200172288442418>)
+- [More Team Colours](<https://discord.com/channels/1091369043488936028/1249441061814927480>)
+- [Eating Makes you grow](<https://discord.com/channels/1091369043488936028/1246856154668339200>) - Added
+ 
+[Back to the top of the thread](#)
