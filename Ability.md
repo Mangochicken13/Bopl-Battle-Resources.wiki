@@ -1,6 +1,6 @@
-Back to [Read Before Posting](../Read-Before-Posting)
+Back to [Read Before Posting](Read-Before-Posting)
 
-## These suggestions concern new abilities
+Full descriptions are found in the discord (link in sidebar)  
 (The catgories are in alphabetical order, posts are not though, might be vaguely chronological)
 
 ## Types
