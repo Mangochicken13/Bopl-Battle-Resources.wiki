@@ -2,4 +2,4 @@
 
 Full descriptions are found in the discord (link in sidebar)
 
-- placeholder
+placeholder

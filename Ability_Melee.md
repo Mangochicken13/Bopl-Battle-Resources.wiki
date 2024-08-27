@@ -1,3 +1,5 @@
 [Back to Abilities](Ability)
 
-- placeholder
+Full descriptions are found in the discord (link in sidebar)
+
+placeholder
