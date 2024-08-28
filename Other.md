@@ -1,4 +1,4 @@
-Back to [Read Before Posting](Read-Before-Posting)
+Back to [Read Before Posting](Read-Before-Posting#popular-suggestions)
 
 Full descriptions are found in the discord (link in sidebar)
 

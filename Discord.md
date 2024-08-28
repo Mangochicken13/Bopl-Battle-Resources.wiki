@@ -1,4 +1,4 @@
-Back to [Read Before Posting](Read-Before-Posting)
+Back to [Read Before Posting](Read-Before-Posting#popular-suggestions)
 
 ## These suggestions concern the Bopl Battle discord server
 

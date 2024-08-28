@@ -1,5 +1,7 @@
 # Answered Suggestions
 
+Back to [Read Before Posting](Read-Before-Posting#already-answered-suggestions)
+
 Suggestions that Zapray has responded to, either with a negative or affirmative response will go here. A date of the response will also accompany each answer, as the answer to the suggestion might change with time.  
 The answers will be in ascending order of reply date, the oldest first, the most recent at the bottom. Dates are in `YYYY/MM/DD`, to avoid complaints about `MM/DD/YYYY` or `DD/MM/YYYY` :smile:
 
