@@ -6,7 +6,8 @@ This is a mirror of what will be a discord thread, as such the links won't natur
 
 Please remember, the game is meant to be fun. Losing control of your player unexpectedly, being suddenly slowed down, or unable to use your abilities, **typically** isn’t fun (there’s a reason blink got nerfed to only last around 0.5s on players, and grapple requires being on top of the other player to tether them), please think about what you’re suggesting before sending it
 
-Also please do search for existing suggestions related to your idea, you may find something similar that has already been posted that you can add on to or react to instead of making a duplicate post
+Also please do search for existing suggestions related to your idea, you may find something similar that has already been posted that you can add on to or react to instead of making a duplicate post. 
+If your idea is sufficiently different to the existing ones you find, feel free to make a post, but maybe consider pointing out the differences between them so people don't just link you here
 
 ---
 
@@ -15,8 +16,13 @@ Also please do search for existing suggestions related to your idea, you may fin
 [General](#General)  
 
 [Frequently Suggested Things](#Frequently-Suggested-Things)
+  - [General Suggestions](Frequent_General_Suggestions)
+  - [Ability Suggestions](Frequent_Ability_Suggestions)
+  - [Discord Suggestions](Frequent_Discord_Suggestions)
+  - [Ability Tweak Suggestions](Frequent_Tweak_Suggestions)
 
 [Already Answered Suggestions](#Already-Answered-Suggestions)
+  - [Thread link](Answered_Suggestions)
 
 [Duplicate Suggestions](#Duplicate-Suggestions)
 
@@ -25,10 +31,11 @@ Also please do search for existing suggestions related to your idea, you may fin
 [Megathreads](#Megathreads)
 
 [Popular Suggestions](#Popular-Suggestions)
-- [Abilities](Ability)
-- [Ability Tweaks](AbilityTweaks)
-- [Achievements](Achievement)
-- [Discord](Discord)
+  - [Abilities](Ability)
+  - [Ability Tweaks](AbilityTweaks)
+  - [Achievements](Achievement)
+  - [Discord](Discord)
+  - [Other](Other)
 
 ---
 
@@ -44,99 +51,35 @@ Check through this list before posting something, if your idea is here, that mea
 
 Some of the bigger ones here are also answered in the [FAQ (Frequently Asked Questions)](https://discord.com/channels/1091369043488936028/1139618952193003610), make sure to read that before posting as well
 
-## General Suggestions
+More detailed explanations of each of these can be found in the indiviual pages, linked in the headers
 
-- Bots to play against
-- Gun Game (ability cycling)
-
-- In-Game chat
-- Emotes/Chat
-
-- More demo abilities
-- Add crossplay for the demo and full version
-- Make the game free (the answer is no)
-
-- Map editor/creator
-- Configs for matches, think things like:
- - Cooldown length modifier
- - Toggle for falling abilities
- - Toggle/slider for platforms falling
- - Map selection
-- Keybind presets
-- Choosing which abilites are selected by the random ability
-- More Ability slots
-
-- Multiple local players in an online game
-- Ports to other platforms
-
-- Anything modding related
-
-## Ability Suggestions
-
-- Invulnerability/Immunity
-- Parry
-- Shield
-
-- Self Destruct
-
-- Mirror
-- Portals
-- C4/Remote Explosives
-- Trampoline
-- Tether (two platforms together)
-
-- Swap Ray
-- Some form of stun (rays, projectiles, grounded traps)
-- EMP
-
-- Airstrike (under various names)
-- Boomerang
-- Sword
-- Molotov (throwable fire)
-
-- Flight
-- Time Rewind
-
-## Tweaks to Abilities
-
-- Standalone ability for Cloning
-- Drill breaking rock
-- Drill creating walkable holes
-
-## Discord Suggestions
-
-- Memes channel
+- [Frequent Suggestions](Frequent_Suggestions)
+  - [General Suggestions](Frequent_General_Suggestions)
+  - [Ability Suggestions](Frequent_Ability_Suggestions)
+  - [Discord Suggestions](Frequent_Discord_Suggestions)
+  - [Ability Tweak Suggestions](Frequent_Tweak_Suggestions)
 
 ## Extra Notes
 
-Anything with a random component is generally not a good idea.  
+Anything with a random component is generally not a good idea, if you really need to have something random, think about why, and what reactions it may cause in players.  
 
 Rays should affect everything, or as close to everything as is reasonable.  
 
-Transformations don't need to be complex, the existing ones of Drill, Rock, and Macho are all relatively intuitive, and don't require more than one button and the movement controls  
+Transformations don't need to be complex, the existing ones of Drill, Rock, and Macho are all relatively intuitive, and don't require more than one button and the movement controls.  
 
 ---
 
-# Already Answered Suggestions
+# [Already Answered Suggestions](Answered_Suggestions)
 
 Suggestions that Zapray has responded to, either with a negative or affirmative response will go here. A date of the response will also accompany each answer, as they might change with time.  
 The answers will be in descending order of reply date, the most recent first, the oldest at the bottom. Dates are in `YYYY/MM/DD`, to avoid complaints about `MM/DD/YYYY` or `DD/MM/YYYY` :smile:
-
-These are hidden discord links, clicking them should bring you to the relevant message or channel, depending on what was more appropriate to link
-
-- [4-pack of game licenses](<https://discord.com/channels/1091369043488936028/1174636994761085018/1174672823957082152>) `2023/11/16`
-- [Choose any colour](<https://discord.com/channels/1091369043488936028/1144720372227379311/1160306867105435708>) `2023/10/08`
-- [More Abilities in the demo](<https://discord.com/channels/1091369043488936028/1144274067814350858/1144315244345295000>) `2023/08/25` - got axed, the answer was “No” if you need to know
-- [Making the platforms use Vector graphics](<https://discord.com/channels/1091369043488936028/1143955567568769034>) `2023/08/24`
-- [Drill creating walkable holes](<https://discord.com/channels/1091369043488936028/1141393645505888287/1141505973467500736>) `2023/08/17` - got axed, you’ll just have to trust that it was answered
-- [Za Warudo sound effect for Time Stop](<https://discord.com/channels/1091369043488936028/1139829308777574473/>)1139834695853547593 `2023/08/12`
 
 ---
 
 # Duplicate Suggestions
 
-Please, Please, Please search through the existing suggestions before making your own. While it may be beneficial in some way 
-- We will lock/delete posts that are explicit copies, whether intentional or not
+Please, Please, Please search through the existing suggestions before making your own
+&nbsp;&nbsp;\- We will lock/delete posts that are explicit copies, whether intentional or not
 
 ---
 
@@ -147,7 +90,7 @@ Please, Please, Please search through the existing suggestions before making you
 \- No per-player screen effects. Remember that local play means all the players are using the same screen, so you can't have a visual effect apply to only one player's screen.  
 &nbsp;&nbsp;\- Side note, The `2.1.0` update has now set the precedent that visual effects can be different in local and online matches, but I'd still shy away from them
 
-\- Remember that controllers exist, and your ability needs to be able to function without a specific mouse input (think along the lines of a teleport to the mouse cursor)
+\- Remember that controllers exist, and your ability needs to be able to function without a specific mouse input, but rather an angle (think along the lines of a teleport to the mouse cursor, this wouldn't work for a controller, but an alternative could take inpiration form the [Bloodied Scarf](https://enterthegungeon.fandom.com/wiki/Bloodied_Scarf) from Enter the Gungeon, being a charged ability that could either move outwards in the direction it was used, or create a controllable ghost player to teleport to when the ability is released)
 
 ## Accessibility considerations
 
