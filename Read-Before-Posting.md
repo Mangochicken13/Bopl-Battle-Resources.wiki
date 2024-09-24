@@ -51,7 +51,7 @@ Check through this list before posting something, if your idea is here, that mea
 
 Some of the bigger ones here are also answered in the [FAQ (Frequently Asked Questions)](https://discord.com/channels/1091369043488936028/1139618952193003610), make sure to read that before posting as well
 
-More detailed explanations of each of these can be found in the indiviual pages, linked in the headers
+More detailed explanations of each of these can be found in the individual pages, linked in the headers
 
 - [Frequent Suggestions](Frequent_Suggestions)
   - [General Suggestions](Frequent_General_Suggestions)

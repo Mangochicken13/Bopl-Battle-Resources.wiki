@@ -27,3 +27,12 @@ Full descriptions are found in the discord (link in sidebar)
 
 [Ice Projectile](<https://discord.com/channels/1091369043488936028/1183749382357663774>)  
 &nbsp;&nbsp;\- Freeze platforms, your enemies, and even the water
+
+[Rubber Bullets](<https://discord.com/channels/1091369043488936028/1277660469317996627>)
+&nbsp;&nbsp;\- Fire a high knockback, straight moving projectile
+
+[Scramble Ray](<https://discord.com/channels/1091369043488936028/1277840356037230592>)
+&nbsp;&nbsp;\- Transmute objects into different ones
+
+[Vacuum Cleaner](<https://discord.com/channels/1091369043488936028/1245763798007025705>)
+&nbsp;&nbsp;\- Suck in projectiles, platforms, and other players

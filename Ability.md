@@ -34,3 +34,7 @@ the line breaks are there every 5 posts to break up the text wall
 - [Fireball](<https://discord.com/channels/1091369043488936028/1245958472714031205>)
 ** **
 - [Eat Platforms](<https://discord.com/channels/1091369043488936028/1202357839532937266>)
+- [Snowball cannon](<https://discord.com/channels/1091369043488936028/1278810200681353378>)
+- [Rubber Bullets](<https://discord.com/channels/1091369043488936028/1277660469317996627>)
+- [Scramble Ray](<https://discord.com/channels/1091369043488936028/1277840356037230592>)
+- [Vacuum Cleaner](<https://discord.com/channels/1091369043488936028/1245763798007025705>)
